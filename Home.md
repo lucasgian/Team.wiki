@@ -7,11 +7,11 @@
 
 ## Segundo Passo -- Criar e configurar banco
 
-* Usando o banco postgres 
-	-- crie um banco postgres
+* Usando o banco postgres   
+	-- crie um banco postgres  
 		— o comando necessário é createdb "name_database".
 
-	-- crie as tabelas necessaria para a aplicação Team (team, users, roles)
+	-- crie as tabelas necessaria para a aplicação Team (team, users, roles)  
 		— o comando necessário é:
 
 			---Tabela team--- 
@@ -46,9 +46,9 @@
 			  CONSTRAINT roles_pkey PRIMARY KEY (id)
 			)
 
-## Terceiro Passo -- Configure o arquivo config/app.php
-	-- Apartir da linha 220.
-			Altere se necessario os valores de:
+## Terceiro Passo -- Configure o arquivo config/app.php  
+	-- Apartir da linha 220.   
+			Altere se necessario os valores de:  
 				'username' => 'gian',
 		        'password' => 'mudar!@#123',
 		        'database' => 'PGT'
